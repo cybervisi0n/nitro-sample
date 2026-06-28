@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug main (LLDB)",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/build_linux/bin/main",
+            "cwd": "${workspaceFolder}/build_linux/bin",
+            "initCommands": [
+                "settings set target.source-map /repo ${workspaceRoot}"
+            ]
+        },
+    ]
+}

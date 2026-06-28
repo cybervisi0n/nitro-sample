@@ -1,0 +1,10 @@
+[wrap-git]
+url = https://github.com/cybervisi0n/NitroSDK.git
+revision = main
+depth = 1
+directory = NitroSDK
+
+[provide]
+dependency_names = NitroSDK
+program_names = makelcf
+

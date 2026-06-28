@@ -1,0 +1,11 @@
+.fontconfig_cache/
+build/
+build_linux/
+build_nx/
+subprojects/libpng-1.6.40/
+subprojects/meson-1.10.0/
+subprojects/nitrorom/
+subprojects/NitroSDK/
+subprojects/packagecache/
+subprojects/tracy/
+subprojects/.wraplock
