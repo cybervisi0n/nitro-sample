@@ -1,3 +1,4 @@
+.cache/
 .fontconfig_cache/
 build/
 build_linux/
@@ -9,3 +10,4 @@ subprojects/NitroSDK/
 subprojects/packagecache/
 subprojects/tracy/
 subprojects/.wraplock
+compile_commands.json
